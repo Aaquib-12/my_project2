@@ -1,0 +1,16 @@
+package Method;
+
+public class Practiseall {
+	// with return type with parameter(static)
+	
+	public static int division(int a, int b)
+	{
+		int c=a/b;
+		return c;
+		
+	}
+public static void main(String[] args) {
+	Practiseall.division(20, 2);
+	
+}
+}

@@ -1,0 +1,50 @@
+package Method;
+
+public class Practisealltypes {
+	
+	// - - without return type without parameter
+	
+/*	public static void product()
+	{
+		int a=12, b=10;
+		System.out.println("Type1 product = " + (a*b));
+		
+	}
+	public static void main(String[] args) {
+		Practisealltypes.product(); 
+	}
+*/
+	
+	// with return type without parameter
+	
+/*	public int product()
+	{
+		int a=12, b=10;
+		
+		int c = a*b;
+		return c;
+		
+	}
+	public static void main(String[] args) {
+		
+		Practisealltypes obj = new Practisealltypes();
+		int x=obj.product();
+		System.out.println("Type2 product = " + x);
+	*/
+	
+	
+	// without return type with parameter
+	
+	public void product(int a, int b)
+	{
+		
+	System.out.println("Product Type 3 = " + (a*b));	
+	
+	
+	}
+	public static void main(String[] args) {
+		Practisealltypes obj = new Practisealltypes();
+		obj.product('A', 1);
+	}
+	
+}

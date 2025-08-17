@@ -1,0 +1,15 @@
+package allprograms;
+
+public class Typecasting {
+
+	public static void main(String[] args) {
+
+	// implicit
+		
+		char c ='A';
+		int i = c;
+		System.out.println("C :" + c + "I :" + i);
+		
+	}
+
+}

@@ -1,0 +1,23 @@
+package Loops;
+
+import java.util.Scanner;
+
+public class Sumofevennumbersloops {
+
+	public static void main(String[] args) {
+Scanner scan = new Scanner(System.in);
+System.out.println("Enter Range");
+int lw = scan.nextInt(), up = scan.nextInt();
+int sum = 0;
+for(int i=lw;i<=up;i++)
+	if(i%2==0)
+{
+	System.out.println(i);
+	sum = sum + i;
+	
+}
+}
+
+	}
+
+}

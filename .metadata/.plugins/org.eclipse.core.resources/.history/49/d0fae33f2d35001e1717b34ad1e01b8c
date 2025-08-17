@@ -1,0 +1,21 @@
+package Method;
+
+import java.util.Scanner;
+
+public class Type3 {
+// -+ without return type with parameter
+	public void product(int a, int b)
+	{
+		System.out.println("Type 3 product = " + (a*b));
+		
+	}
+	public static void main(String[] args) {
+	/*	Scanner scan = new Scanner(System.in);
+		System.out.println("Enter a,b values");
+		int a = scan.nextInt(), b=scan.nextInt(); */
+		Type3 obj = new Type3();  
+		//obj.product('A','A');
+		obj.product(6,6);
+	}
+	
+}

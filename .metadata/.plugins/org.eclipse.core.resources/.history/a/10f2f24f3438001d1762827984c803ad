@@ -1,0 +1,14 @@
+package Assignment1;
+
+public class AssignmentP2 {
+public static void main(String[] args) {
+	// sum of five digit number
+	// number = 54321
+	int num = 54321;
+	int a = num%10;
+	int b = num/10;
+	int sum = a + b;
+	System.out.println("Sum :" + sum);
+	
+}
+}

@@ -1,0 +1,15 @@
+package Methods;
+
+public class Type2add {
+	// Type 2 - With return type without parameter
+	public void addition()
+	
+	{
+		int a = 15, b = 30;
+		int c = a+b;
+		return;
+		
+		
+	}
+
+}

@@ -1,0 +1,30 @@
+package allsession;
+
+import java.util.Scanner;
+
+public class Gameexample {
+
+	public static void main(String[] args) {
+Scanner scan = new Scanner(System.in);
+System.out.println("Enter level-1 score");
+int lev1 = scan.nextInt();
+if(lev1>3000)
+	System.out.println("Congratulations you have unlocked level -2");
+else
+	System.out.println("Try next time");
+System.out.println("Enter level-2 score");
+int lev2 = scan.nextInt();
+if(lev2>=6000)
+	System.out.println("Congratulations you have unlocked level -3");
+else
+	System.out.println("Nice attempt try next time");
+System.out.println("Enter level-3 score");
+int lev3 = scan.nextInt();
+if(lev3>9000)
+	System.out.println("You won the game");
+else
+	System.out.println("You are runner up");
+
+	}
+
+}

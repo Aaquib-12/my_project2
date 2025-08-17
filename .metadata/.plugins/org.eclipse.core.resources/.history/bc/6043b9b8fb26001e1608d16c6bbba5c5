@@ -1,0 +1,17 @@
+package Method;
+
+public class subsub {
+	// without return type without parameter
+	int a=50,b=20;
+	public void addition()
+	{
+		
+		System.out.println("Addition = "+(a+b));
+	}
+	
+	public static void main(String[] args) {
+		subsub obj = new subsub();
+		obj.addition();
+	}
+
+}

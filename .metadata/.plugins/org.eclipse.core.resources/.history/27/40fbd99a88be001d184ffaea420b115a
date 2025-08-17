@@ -1,0 +1,28 @@
+package Webdriverexamples;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.Keys;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.edge.EdgeDriver;
+
+public class Autocompletefeature {
+	public static void main(String[] args) {
+		String expectedTitle = "Online Shopping site in India: Shop Online for Mobiles, Books, Watches, Shoes and More - Amazon.in";
+		System.setProperty("webdriver.edge.driver","C:\\jarfiles\\msedgedriver.exe");
+		WebDriver driver = new EdgeDriver();
+		driver.get("http://www.amazon.in");
+		
+		By amazon_SearchBox_locator =By.id("twotabsearchtextbox");
+		 WebElement amazon_SearchBox_element = driver.findElement(amazon_SearchBox_locator);
+		 amazon_SearchBox_element.sendKeys("Dates");
+		 amazon_SearchBox_element.sendKeys(Keys.ENTER);
+		 
+		 
+		 
+		
+		
+		
+
+}
+}

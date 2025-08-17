@@ -1,0 +1,23 @@
+package allsession;
+
+import java.util.Scanner;
+
+public class Calculatorelseif {
+
+	public static void main(String[] args) {
+Scanner scan = new Scanner(System.in);
+System.out.println("Select operator");
+System.out.println("Select a,b values");
+int a = scan.nextInt(), b = scan.nextInt();
+char operator = scan.next().charAt(0);
+if(operator == '+')
+	System.out.println("sum =(a+b) ");
+else if(operator == '-')
+	System.out.println("sub =(a-b)");
+else if(operator == '*')
+	System.out.println("Mul = (a*b)");
+else
+	System.out.println("Invalid operator");
+	}
+
+}

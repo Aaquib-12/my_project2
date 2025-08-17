@@ -1,0 +1,31 @@
+package Method;
+
+public class Alltypes {
+	//  + + with return type with parameter
+/*	int c;
+	public int subtraction(int a, int b)
+	{
+		c=a-b;
+		return c;
+		
+	}
+public static void main(String[] args) {
+	Alltypes obj = new Alltypes();
+	int x=obj.subtraction(70, 30);
+	System.out.println("Subtraction = "+x);   
+	
+}
+*/
+	
+	// - - without return type without parameter
+	
+	public void subtraction()
+	{
+		int a=150,b=50;
+		System.out.println("Subtraction ="+(a-b));
+	}
+	public static void main(String[] args) {
+		Alltypes obj = new Alltypes();
+		obj.subtraction();
+	}
+}

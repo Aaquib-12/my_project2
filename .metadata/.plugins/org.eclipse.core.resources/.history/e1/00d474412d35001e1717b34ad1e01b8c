@@ -1,0 +1,19 @@
+package Method;
+
+public class Type4 {
+	// with return type with parameter
+	
+	public int product(int a, int b)
+	{
+		
+		int c = a*b;
+		return c;
+		
+	}
+	public static void main(String[] args) {
+		Type4 obj = new Type4();
+		 int x= obj.product(9, 9);
+		 System.out.println("Type 4 Product = "+ x);
+	}
+
+}

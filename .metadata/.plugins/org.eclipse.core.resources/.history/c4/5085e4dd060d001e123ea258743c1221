@@ -1,0 +1,38 @@
+package allprograms;
+
+public class Typecasting {
+
+	public static void main(String[] args) {
+
+	// implicit
+		/*		
+		char c ='A';
+		int i = c;
+		System.out.println("C :" + c +  "\nI :" + i);
+*/		
+	/*	
+		char c ='A';
+		int i = 'c';      // Here in o/p we will get ASCII value of 'c' which is 99 becoz c is in single quotaion
+		System.out.println("C :" + c +  "\nI :" + i);
+		*/
+		
+		// explicit
+		/*		
+		int j = 121;
+		char k = (char)j;
+		System.out.println("J :" + j + "\nK :" +k );
+	*/
+		/*		
+		int x = 5;
+		double y = x;
+		System.out.println(y);   // o/p = 5.0
+	*/	
+		int x = 10;
+		char c = (char) x;
+		System.out.println("X :" + x + "\nC : " + c);
+
+		
+		
+	}
+
+}

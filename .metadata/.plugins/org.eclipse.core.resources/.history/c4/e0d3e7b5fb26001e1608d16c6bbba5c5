@@ -1,0 +1,14 @@
+package Method;
+
+public class subadd {
+	// without return type with parameter
+	int a,b;
+	public void addition(int a,int b)
+	{
+		System.out.println("Addition = "+ (a+b));
+	}
+public static void main(String[] args) {
+	subadd obj  = new subadd();
+	obj.addition(100, 50);
+}
+}

@@ -1,0 +1,11 @@
+package Method;
+
+public class Bank2test {
+	public static void main(String[] args) {
+		Bank2 b = new Bank2();
+		
+		b.setbalance(1234, 2000);
+		b.getbalance(1234);
+	}
+
+}
